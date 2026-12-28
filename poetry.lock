@@ -756,14 +756,14 @@ pyflakes = ">=4.1.0,<4.2.0"
 
 [[package]]
 name = "flake8-bugbear"
-version = "26.12.23"
+version = "26.12.27"
 description = "A plugin for flake8 finding likely bugs and design problems in your program. Contains warnings that don't belong in pyflakes and pycodestyle."
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "flake8_bugbear-26.12.23-py3-none-any.whl", hash = "sha256:85b256e3438fc139a635ce69c07d123319d15ae7c42567bf0ed0f6d7db06a706"},
-    {file = "flake8_bugbear-26.12.23.tar.gz", hash = "sha256:2d17b121c8bc6d05c2122e8bc47e44d169a0ec371d8e00072a374a02df2433ec"},
+    {file = "flake8_bugbear-26.12.27-py3-none-any.whl", hash = "sha256:005d5b561550b9d274da17cf3f872e8fbbba2f53d23d07c302de3e511c7025c1"},
+    {file = "flake8_bugbear-26.12.27.tar.gz", hash = "sha256:cb14fadcf815383aa074186d6bc2687a91bfecaccb5cfbfd0ab12288e2744b28"},
 ]
 
 [package.dependencies]
@@ -1812,4 +1812,4 @@ cffi = ["cffi (>=1.17,<2.0) ; platform_python_implementation != \"PyPy\" and pyt
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.11"
-content-hash = "f50ad78a8f8d91465346a6a8bdeb1b4fe665b304ef758d7a59504d3c926fe3e3"
+content-hash = "ae2692a28182e8ff312d98b957fcebd5ef0981f4989f2506a64286e64d71a554"
